@@ -1,1 +1,1 @@
-Welcome to the Cyber-patriot-wiki wiki!
+This is the cyber patriot wiki.  
