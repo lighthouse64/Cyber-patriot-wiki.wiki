@@ -1,1 +1,3 @@
 This is the cyber patriot wiki.  
+
+Cyber Patriot is a computer security competition in which teams try to score points by fixing the most vulnerabilities on a given virtual machine.  The competition is generally held from fall to spring, and there are monthly rounds where the competition happens.  Generally, the rounds start off being easy, but progressively increase in difficulty as the competition goes on.
